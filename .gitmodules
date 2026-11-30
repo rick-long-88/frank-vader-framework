@@ -1,0 +1,15 @@
+[submodule "components/bruce"]
+	path = components/bruce
+	url = https://github.com/BruceDevices/firmware.git
+[submodule "components/halehound-cyd"]
+	path = components/halehound-cyd
+	url = https://github.com/JesseCHale/HaleHound-CYD.git
+[submodule "components/tagtinker"]
+	path = components/tagtinker
+	url = https://github.com/i12bp8/TagTinker.git
+[submodule "components/esp32-bluejammer"]
+	path = components/esp32-bluejammer
+	url = https://github.com/EmenstaNougat/ESP32-BlueJammer.git
+[submodule "components/esp32marauder"]
+	path = components/esp32marauder
+	url = https://github.com/justcallmekoko/ESP32Marauder.git

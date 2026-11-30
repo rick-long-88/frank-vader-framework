@@ -1,0 +1,57 @@
+{
+  "name": "frank-vader-framework",
+  "description": "Umbrella workspace for Frank Vader firmware projects; not a merged firmware image.",
+  "safety": "Authorized use only. Confirm exact board, chip, and display before flashing. No capability is merged into Bruce automatically.",
+  "components": [
+    {
+      "name": "bruce",
+      "path": "components/bruce",
+      "repo": "https://github.com/BruceDevices/firmware.git",
+      "commit": "2b6ba4d490bfcf94ce2574c6154537dbd5838c3d",
+      "role": "main firmware base for Frank Vader",
+      "build_system": "PlatformIO",
+      "build_command": "pio run",
+      "note": "Frank Vader changes are in upstream PR #3153, not in this pinned commit"
+    },
+    {
+      "name": "halehound-cyd",
+      "path": "components/halehound-cyd",
+      "repo": "https://github.com/JesseCHale/HaleHound-CYD.git",
+      "commit": "5870db62d2f58a70bb7ad195d7cf7f63ee7d8f9d",
+      "role": "CYD / BLE research reference",
+      "build_system": "documented as PlatformIO",
+      "build_command": "none available in this checkout",
+      "note": "Documentation and release pointers only; no build sources pinned"
+    },
+    {
+      "name": "tagtinker",
+      "path": "components/tagtinker",
+      "repo": "https://github.com/i12bp8/TagTinker.git",
+      "commit": "a906ed32ce025d9b350ec6e7f533d093be9be2b1",
+      "role": "Flipper Zero infrared ESL research tool",
+      "build_system": "Makefile + ufbt / ESP-IDF / Node",
+      "build_command": "make build-all",
+      "note": "Requires a Flipper Zero; not an ESP32 target"
+    },
+    {
+      "name": "esp32-bluejammer",
+      "path": "components/esp32-bluejammer",
+      "repo": "https://github.com/EmenstaNougat/ESP32-BlueJammer.git",
+      "commit": "8fbdcab151f368abde999700a8940c7bf35d445e",
+      "role": "2.4 GHz disruption reference",
+      "build_system": "prebuilt binaries",
+      "build_command": "none available in this checkout",
+      "note": "Jamming is illegal outside authorized, controlled testing"
+    },
+    {
+      "name": "esp32marauder",
+      "path": "components/esp32marauder",
+      "repo": "https://github.com/justcallmekoko/ESP32Marauder.git",
+      "commit": "d9197cf063cede379104ca8673c2d952d66575a3",
+      "role": "WiFi / Bluetooth security suite reference",
+      "build_system": "PlatformIO",
+      "build_command": "pio test -e native",
+      "note": "Pinned config defines a native test env; firmware images come from upstream releases"
+    }
+  ]
+}
