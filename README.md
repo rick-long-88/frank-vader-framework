@@ -17,6 +17,7 @@ to live, one place to document them, and one place to sync them.
 | `components/tagtinker` | [i12bp8/TagTinker](https://github.com/i12bp8/TagTinker) | Flipper Zero infrared ESL research tool |
 | `components/esp32-bluejammer` | [EmenstaNougat/ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer) | 2.4 GHz disruption reference |
 | `components/esp32marauder` | [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) | WiFi / Bluetooth security suite reference |
+| `components/lcd-show` | [goodtft/LCD-show](https://github.com/goodtft/LCD-show) | Raspberry Pi LCD driver / display configuration reference |
 
 See [COMPONENTS.md](COMPONENTS.md) for pinned commits, build commands, and
 component-specific safety notes.

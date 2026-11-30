@@ -11,6 +11,7 @@ matches the board in front of you.
 | TagTinker | `components/tagtinker` | `a906ed32ce025d9b350ec6e7f533d093be9be2b1` | Makefile + ufbt / ESP-IDF / Node | Source tree, 79 tracked files |
 | ESP32-BlueJammer | `components/esp32-bluejammer` | `8fbdcab151f368abde999700a8940c7bf35d445e` | Prebuilt binaries | Binaries, docs, and 3D files, 42 tracked files |
 | ESP32Marauder | `components/esp32marauder` | `d9197cf063cede379104ca8673c2d952d66575a3` (`nightly_d9197cf`) | PlatformIO | Source tree, 717 tracked files; config defines a native test env |
+| LCD-show | `components/lcd-show` | `a36c00a55e11f0de3b4be0e66f0a2cec47076e23` | Raspberry Pi shell scripts | Display driver scripts, 235 tracked files |
 
 ## Bruce
 
@@ -90,3 +91,19 @@ pio test -e native
 
 The firmware images are distributed as upstream releases. Authorized use only:
 test networks and devices you own or have written permission to test.
+
+## LCD-show
+
+Role: Raspberry Pi LCD driver and display configuration reference. Not an
+ESP32 firmware and not part of the Bruce build.
+
+The pinned checkout holds `*-show` scripts for many GoodTFT / LCDwiki panels,
+plus `rotate.sh`, `system_config.sh`, backup/restore helpers, and bundled
+Raspberry Pi framebuffer packages. It is useful as a wiring and init-order
+reference for SPI LCD panels, but its scripts target Raspberry Pi OS and can
+rewrite boot configuration. Do not run them on the ESP32-S3 or on the Bruce
+firmware checkout.
+
+There is no PlatformIO environment here. Any display change for Frank Vader
+still belongs in the `fv_n16r8_displayg` Bruce environment and its TFT_eSPI
+driver files, not in this submodule.

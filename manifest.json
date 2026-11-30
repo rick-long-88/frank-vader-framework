@@ -52,6 +52,16 @@
       "build_system": "PlatformIO",
       "build_command": "pio test -e native",
       "note": "Pinned config defines a native test env; firmware images come from upstream releases"
+    },
+    {
+      "name": "lcd-show",
+      "path": "components/lcd-show",
+      "repo": "https://github.com/goodtft/LCD-show.git",
+      "commit": "a36c00a55e11f0de3b4be0e66f0a2cec47076e23",
+      "role": "Raspberry Pi LCD driver / display configuration reference",
+      "build_system": "Raspberry Pi shell scripts",
+      "build_command": "none; reference only",
+      "note": "Not ESP32 firmware; scripts target Raspberry Pi OS and can rewrite boot config"
     }
   ]
 }

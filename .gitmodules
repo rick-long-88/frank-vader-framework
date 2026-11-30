@@ -13,3 +13,6 @@
 [submodule "components/esp32marauder"]
 	path = components/esp32marauder
 	url = https://github.com/justcallmekoko/ESP32Marauder.git
+[submodule "components/lcd-show"]
+	path = components/lcd-show
+	url = https://github.com/goodtft/LCD-show.git
